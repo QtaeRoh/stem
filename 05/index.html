@@ -1,4 +1,43 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<!DOCTYPE html><html lang="ko"><head>
+<!-- aio-track:start (올인원 자료 페이지 추적 v1 2026-12-08: GA4 G-D3Z0P8VQ6G + 메타 픽셀 + 홈페이지·라이브클래스·예약 링크 꼬리표) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3Z0P8VQ6G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+var PIXEL=true;
+var h=location.hostname,seg=location.pathname.split('/').filter(Boolean);
+var SITE=/allinoneedu\.net$/.test(h)?h.split('.')[0]:(/github\.io$/.test(h)&&seg.length?seg[0]:h.split('.')[0]);
+SITE=(SITE||'site').toLowerCase().replace(/[^a-z0-9]+/g,'_');
+var TEACH=/^(areum|decision|goeun|hyuncheol|jasmine|kyunghee|pentakill|saerom|seokhoon|sujung|yongsik|yunju)$/.test(SITE);
+var pp=seg.slice(/github\.io$/.test(h)?1:0).join('_').replace(/\.html?$/,'');
+var PAGE=(pp||'home').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40);
+var q=new URLSearchParams(location.search),IN='direct';
+try{if(q.get('utm_source')){sessionStorage.setItem('aio_in',q.get('utm_source'));}IN=sessionStorage.getItem('aio_in')||'';}catch(e){IN=q.get('utm_source')||'';}
+if(!IN){try{var rh=document.referrer?new URL(document.referrer).hostname:'';IN=!rh?'direct':(/allinoneedu\.net$/.test(rh)?'internal':'ref_'+rh.replace(/^www\./,'').split('.')[0]);}catch(e){IN='direct';}}
+IN=IN.toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,30);
+gtag('js',new Date());gtag('config','G-D3Z0P8VQ6G',{site:SITE,page_key:PAGE});
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2283027713094000');fbq('track','PageView');}
+function camp(u){var x=u.hostname+u.pathname;
+if(/jungsi/.test(x))return 'jungsi3_2027';if(/focus40|care|managed/.test(x))return 'care_2027';if(/decision/.test(x))return 'decision_2027';
+if(/consult/.test(x))return 'consult';if(/whattime/.test(x))return 'consult';if(/liveklass/.test(x))return 'ebook_free';return 'lead_'+SITE;}
+function target(u){var x=u.hostname;return /^(www\.)?allinoneedu\.net$/.test(x)||/liveklass\.com$/.test(x)||/whattime\.co\.kr$/.test(x);}
+function deco(a){try{var u=new URL(a.getAttribute('href'),location.href);if(!/^https?:$/.test(u.protocol)||!target(u))return;
+if(!u.searchParams.get('utm_source')){u.searchParams.set('utm_source',SITE);u.searchParams.set('utm_medium',TEACH?'teacher_page':'lead_page');u.searchParams.set('utm_campaign',camp(u));}
+if(!u.searchParams.get('utm_content'))u.searchParams.set('utm_content',PAGE+'__'+IN);a.href=u.toString();}catch(e){}}
+function all(){var L=document.querySelectorAll('a[href]');for(var i=0;i<L.length;i++)deco(L[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;deco(a);
+try{var u=new URL(a.href,location.href),x=u.hostname+u.pathname,t='other';
+if(/\.pdf$/i.test(u.pathname)||a.hasAttribute('download'))t='pdf';else if(/kakao/.test(u.hostname))t='kakao';
+else if(/whattime|consult/.test(x))t='consult';else if(/jungsi|focus40|care|decision|payment/.test(x)&&/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='program';
+else if(/liveklass/.test(u.hostname))t='liveklass';else if(/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='homepage';else if(/allinoneedu\.net$/.test(u.hostname))t='other_page';
+if(t==='other'&&u.hostname===location.hostname)return;
+gtag('event','cta_click',{cta_type:t,site:SITE,page_key:PAGE,link_domain:u.hostname,link_url:u.origin+u.pathname,link_text:(a.innerText||'').trim().slice(0,60),in_source:IN});
+if(PIXEL&&window.fbq){if(t==='pdf')fbq('track','Lead',{content_name:SITE+'_'+PAGE});else if(t==='kakao')fbq('trackCustom','KakaoChannelAdd',{site:SITE});else if(t==='consult'||t==='program')fbq('trackCustom','ConsultationCTA',{site:SITE,cta:t});}}catch(e){}},true);
+})();
+</script>
+<!-- aio-track:end -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>AI·데이터 사회 · 한 주제로 3년 잇기 | 올인원에듀</title>
 <meta name="description" content="AI·데이터 사회 주제를 1학년 공통과목에서 3학년 진로선택까지 잇는 탐구 줄기 4개와 단계별 추천 신간.">
 <meta property="og:title" content="[무료] AI·데이터 사회 · 한 주제로 3년 잇기"><meta property="og:description" content="올인원에듀 관리형 컨설팅 무료 가이드 · 알고리즘·데이터·미디어·일자리 · 학년별 단원, 탐구 질문, 함께 읽을 신간까지 한 번에"><meta property="og:type" content="website">
